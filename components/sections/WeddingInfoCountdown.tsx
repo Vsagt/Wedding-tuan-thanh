@@ -1,6 +1,8 @@
 "use client"
 
 import React, { useState, useEffect } from 'react';
+import RSVPForm from './RSVPForm';
+import { AnimatePresence, motion } from 'framer-motion';
 
 const WeddingInfoCountdown = () => {
   const [timeLeft, setTimeLeft] = useState({
@@ -9,6 +11,11 @@ const WeddingInfoCountdown = () => {
     minutes: 0,
     seconds: 0,
   });
+  const [isRSVPModalOpen, setIsRSVPModalOpen] = useState(false);
+
+  const handleRSVPSuccess = () => {
+    console.log('RSVP Submitted successfully');
+  };
 
   // Thiết lập ngày mục tiêu (Ngày cưới: 19/03/2027 lúc 18:30)
   const targetDate = new Date('2027-03-19T18:30:00');
@@ -106,6 +113,40 @@ const WeddingInfoCountdown = () => {
           </div>
         </div>
       </div>
+                              {/* RSVP Button & Form Area */}
+        <div className="mt-12 min-h-[100px] flex items-center justify-center">
+          <AnimatePresence mode="wait">
+            {!isRSVPModalOpen ? (
+              <motion.button
+                key="button"
+                initial={{ opacity: 0, scale: 0.9 }}
+                animate={{ opacity: 1, scale: 1 }}
+                exit={{ opacity: 0, scale: 0.9 }}
+                onClick={() => setIsRSVPModalOpen(true)}
+                className="px-8 py-4 bg-ux-burgundy text-white rounded-full font-bold shadow-lg hover:scale-105 transition-transform"
+              >
+                Xác nhận tham dự
+              </motion.button>
+            ) : (
+              <motion.div
+                key="form"
+                initial={{ opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: 10 }}
+                className="w-full"
+              >
+                <RSVPForm 
+                  onClose={() => setIsRSVPModalOpen(false)} 
+                  onSuccess={() => {
+                    console.log('Submitted');
+                    setIsRSVPModalOpen(false);
+                  }} 
+                />
+              </motion.div>
+            )}
+          </AnimatePresence>
+        </div>
+
     </section>
   );
 };

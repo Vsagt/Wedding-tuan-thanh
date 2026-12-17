@@ -7,12 +7,12 @@ import Flower from './sections/Flower';
 import SectionRibbon from './decorations/SectionRibbon';
 import PhotoGallery from './sections/PhotoGallery';
 import WeddingInfoCountdown from './sections/WeddingInfoCountdown';
+import Guestbook from './sections/Guestbook';
 
 // Các component giả lập cho các phần chưa làm
 const Countdown = () => <div className="p-20 text-center bg-gray-50">Đếm Ngược (Sẽ cập nhật)</div>;
 const RSVP = () => <div className="p-20 text-center bg-gray-50">Xác Nhận Tham Dự (Sẽ cập nhật)</div>;
 const Schedule = () => <div className="p-20 text-center bg-gray-50">Lịch Trình (Sẽ cập nhật)</div>;
-const Guestbook = () => <div className="p-20 text-center bg-gray-50">Sổ Lưu Bút (Sẽ cập nhật)</div>;
 
 const MainPage = () => {
   return (
@@ -52,17 +52,6 @@ const MainPage = () => {
       <div className="relative"> 
         <div className="relative z-10">
           <WeddingInfoCountdown />
-        </div>
-      </div>
-      <SectionRibbon />
-
-      {/* Section: RSVP */}
-      <div className="relative">
-        <Flower left="80%" top="70%" scale={1} rotate={-5} zIndex={0} />
-        <Flower left="80%" top="40%" scale={1} rotate={-5} zIndex={0} />
-        
-        <div className="relative z-10">
-          <RSVP />
         </div>
       </div>
       <SectionRibbon />
