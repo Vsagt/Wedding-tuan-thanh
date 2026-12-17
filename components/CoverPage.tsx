@@ -51,7 +51,7 @@ const CoverPage = ({ onOpenInvitation }: CoverPageProps) => {
             </svg>
           </div>
         </div>
-        <p className="font-['var(--font-playfair)'] text-foreground font-bold mt-2 mb-1">12 tháng 2, 2027</p>
+        <p className="font-['var(--font-playfair)'] text-foreground font-bold mt-2 mb-1">19 tháng 3, 2027</p>
         
         <p className="font-['var(--font-great-vibes)'] text-1xl text-ux-burgundy font-bold mb-10 ">
           Thân Mời

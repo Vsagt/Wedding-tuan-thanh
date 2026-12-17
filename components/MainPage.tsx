@@ -6,6 +6,7 @@ import Family from './sections/Family';
 import Flower from './sections/Flower';
 import SectionRibbon from './decorations/SectionRibbon';
 import PhotoGallery from './sections/PhotoGallery';
+import WeddingInfoCountdown from './sections/WeddingInfoCountdown';
 
 // Các component giả lập cho các phần chưa làm
 const Countdown = () => <div className="p-20 text-center bg-gray-50">Đếm Ngược (Sẽ cập nhật)</div>;
@@ -47,20 +48,17 @@ const MainPage = () => {
       </div>
       <SectionRibbon />
 
-      {/* Section: Countdown */}
-      <div className="relative">
-        <Flower left="80%" top="40%" scale={1} rotate={-5} zIndex={0} />
-        <Flower left="80%" top="40%" scale={1} rotate={-5} zIndex={0} />
-        
+      {/* Section: WeddingInfoCountdown */}
+      <div className="relative"> 
         <div className="relative z-10">
-          <Countdown />
+          <WeddingInfoCountdown />
         </div>
       </div>
       <SectionRibbon />
 
       {/* Section: RSVP */}
       <div className="relative">
-        <Flower left="80%" top="40%" scale={1} rotate={-5} zIndex={0} />
+        <Flower left="80%" top="70%" scale={1} rotate={-5} zIndex={0} />
         <Flower left="80%" top="40%" scale={1} rotate={-5} zIndex={0} />
         
         <div className="relative z-10">
@@ -92,7 +90,7 @@ const MainPage = () => {
       <SectionRibbon />
       
       <footer className="p-10 text-center text-gray-400 text-xs">
-        <p>© 2026 Wedding Invitation. All rights reserved.</p>
+        <p>Wedding Invitation. Vibe code 100%=gemma4.</p>
       </footer>
     </div>
   );

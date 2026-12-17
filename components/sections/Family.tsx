@@ -12,7 +12,7 @@ const Family = () => {
         <div className="flex flex-row items-center justify-center gap-4 md:gap-12">
           <div className="space-y-2 flex-1">
             <p className="text-foreground uppercase font-bold tracking-widest text-[13px] md:text-xs">Nhà Trai</p>
-            <p className="text-base md:text-lg mb-0 font-semibold  text-ux-burgundy">Vì Anh Hùng</p>
+            <p className="text-base md:text-lg mb-0 font-semibold  text-ux-burgundy">Vì Anh Hùng</p> 
             <p className="text-base md:text-lg mb-2 font-semibold text-ux-burgundy">Nguyễn Thị Sinh</p>
             <p className="text-xs md:text-sm text-foreground">Thôn Minh Thịnh, xã Kiên Thọ, tỉnh Thanh Hóa</p>
           </div>
@@ -51,7 +51,7 @@ const Family = () => {
             TƯ GIA
           </h3>
           <p className="text-[11px] md:text-sm font-sans text-ux-foreground tracking-[0.2em] uppercase mt-2">
-            VÀO LÚC 09:30, THỨ BẢY
+            VÀO LÚC 09:30, THỨ SÁU
           </p>
           
           <div className="flex items-center justify-center gap-4 md:gap-6 mt-6">
@@ -61,16 +61,16 @@ const Family = () => {
             <div className="w-[1px] h-12 md:h-20 bg-red-200"></div>
             <div className="flex flex-col items-start justify-center text-left">
               <span className="text-xl md:text-2xl font-serif text-ux-burgundy leading-none">
-                THÁNG 12
+                THÁNG 3
               </span>
               <span className="text-xl md:text-2xl font-serif text-ux-burgundy leading-none">
-                2026
+                2027
               </span>
             </div>
           </div>
           
           <p className="text-[11px] md:text-xs text-ux-foreground mt-4 italic">
-            (TỨC NGÀY 11 THÁNG 11 NĂM BÍNH NGỌ)
+            (TỨC NGÀY 12 THÁNG 02 NĂM ĐINH MÙI)
           </p>
         </div>
       </div>

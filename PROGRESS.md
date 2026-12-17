@@ -15,24 +15,20 @@
 
 ## Việc cần làm tiếp theo
 ### Bước 1: Viết lại Gallery
+### Bước 2: Viết Xác nhận tham dự
+### Bước 3: Viết sổ lưu bút
 
-### Bước 2: Cấu trúc & Thẩm mỹ hệ thống (Foundation)
+### Bước 4: Cấu trúc & Thẩm mỹ hệ thống (Foundation)
 - [ ] Cập nhật `globals.css` với bảng màu Burgundy & Cream và các biến Typography chuẩn.
 - [ ] Sửa lỗi đường dẫn font trong `layout.tsx`.
 - [ ] Thống nhất cấu trúc thư mục (Chuyển toàn bộ component vào `src/components`).
 
-### Bước 3: Tối ưu hiệu năng & Thành phần chính (Core)
+### Bước 5: Tối ưu hiệu năng & Thành phần chính (Core)
 - [ ] Thay thế toàn bộ thẻ `<img>` bằng `next/image` (tối ưu tốc độ load và SEO).
 - [ ] Refactor `app/page.tsx` để tách biệt Server/Client component.
 - [ ] Hoàn thiện hiệu ứng `PageTransition` để đảm bảo không bị lỗi hydration.
 
-### Bước 4: Phát triển các tính năng còn thiếu (Feature Completion)
-- [ ] **RSVP:** Xây dựng Modal xác nhận tham dự, chọn số lượng người.
-- [ ] **Countdown:** Xây dựng bộ đếm ngược thời gian thực đến ngày 19/12/2026.
-- [ ] **Schedule:** Xây dựng timeline sự kiện với các icon minh họa.
-- [ ] **Guestbook:** Xây dựng form nhập lời chúc và danh sách hiển thị lời chúc (sử dụng State hoặc LocalStorage tạm thời).
-
-### Bước 5: Kiểm thử & Hoàn thiện (Final Polish)
+### Bước 6: Kiểm thử & Hoàn thiện (Final Polish)
 - [ ] Kiểm tra Responsive trên các thiết bị di động (Mobile-first).
 - [ ] Kiểm tra tính dễ tiếp cận (Accessibility - Alt tags, ARIA labels).
 - [ ] Kiểm tra hiệu ứng nhạc nền (Floating Music Toggle).
