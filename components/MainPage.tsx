@@ -30,7 +30,7 @@ const MainPage = () => {
       {/* Section: Family */}
       <div className="relative">
       
-        <Flower left="68%" top="56%" scale={1} rotate={-32} zIndex={0} />
+        <Flower left="68%" top="48%" scale={1} rotate={-32} zIndex={0} />
         
         <div className="relative z-10">
           <Family />

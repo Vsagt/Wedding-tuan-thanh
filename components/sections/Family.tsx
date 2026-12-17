@@ -43,10 +43,35 @@ const Family = () => {
           </div>
         </div>
 
-        <div className="space-y-2">
-          <p className="text-gray-500 uppercase tracking-widest text-xs">Lễ thành hôn được cử hành tại Tư gia</p>
-          <p className="text-lg font-semibold text-gray-800">VÀO LÚC 09:30 - THỨ BẢY, 19 THÁNG 12, 2026</p>
-          <p className="text-sm text-gray-500">(Tức ngày 11 tháng 11 năm Bính Ngọ)</p>
+   <div className="mt-12 space-y-1 text-center">
+          <h3 className="text-lg md:text-2xl font-serif text-ux-burgundy leading-tight">
+            LỄ THÀNH HÔN ĐƯỢC CỬ HÀNH TẠI
+          </h3>
+          <h3 className="text-lg md:text-2xl font-serif text-ux-burgundy">
+            TƯ GIA
+          </h3>
+          <p className="text-[11px] md:text-sm font-sans text-ux-foreground tracking-[0.2em] uppercase mt-2">
+            VÀO LÚC 09:30, THỨ BẢY
+          </p>
+          
+          <div className="flex items-center justify-center gap-4 md:gap-6 mt-6">
+            <span className="text-7xl md:text-9xl font-serif text-ux-burgundy leading-none">
+              19
+            </span>
+            <div className="w-[1px] h-12 md:h-20 bg-red-200"></div>
+            <div className="flex flex-col items-start justify-center text-left">
+              <span className="text-xl md:text-2xl font-serif text-ux-burgundy leading-none">
+                THÁNG 12
+              </span>
+              <span className="text-xl md:text-2xl font-serif text-ux-burgundy leading-none">
+                2026
+              </span>
+            </div>
+          </div>
+          
+          <p className="text-[11px] md:text-xs text-ux-foreground mt-4 italic">
+            (TỨC NGÀY 11 THÁNG 11 NĂM BÍNH NGỌ)
+          </p>
         </div>
       </div>
     </section>
