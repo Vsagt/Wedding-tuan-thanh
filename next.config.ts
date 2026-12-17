@@ -1,9 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* Cấu hình cho phép truy cập từ IP nội bộ của bạn */
-  allowedDevOrigins: ['192.168.1.15'],
-  
+  /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {

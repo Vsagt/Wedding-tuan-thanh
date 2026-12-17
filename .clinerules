@@ -1,0 +1,44 @@
+# Project Rules: Next.js Online Wedding Invitation
+
+## 1. Roles & Workflow
+- **Chief Engineer :** Đọc đặc tả giao diện trong rule này và `progress.md`, tự thiết kế toàn bộ kiến trúc hệ thống (`architecture.md`), chia nhỏ công việc thành các Step gọn nhẹ, định nghĩa data contract và kiểm soát chất lượng từng bước. Không viết dồn toàn bộ code trong một lượt.
+- **Coder / Builder (Local `qwen3.5:9b` via Ollama):** Thực hiện đúng từng Step được giao, bám sát `architecture.md` và đặc tả giao diện bên dưới, giữ code modular, chặt chẽ TypeScript, không tự ý sửa ngoài phạm vi Step hiện tại.
+
+## 2. Mandatory Skills
+Luôn vận dụng 3 skills có sẵn trong xuyên suốt quá trình thiết kế kiến trúc và viết code:
+- **Modern web guidance:** Chuẩn Next.js App Router, tối ưu font (`next/font/google` có `vietnamese` subset) và hình ảnh (`next/image`), hiệu năng mượt trên mobile, semantic HTML, xử lý trạng thái client/server an toàn (tránh hydration mismatch).
+- **Lucian UX/UI:** Trải nghiệm mobile-first tự nhiên, thao tác mở thiệp/cuộn trang/mở nhạc/RSVP/sổ lưu bút/mở hộp quà mừng mượt mà, phản hồi rõ ràng, không gây rối mắt.
+- **Frontend design:** Thẩm mỹ editorial romantic burgundy & cream, phân cấp typography tinh tế, họa tiết hoa hải quỳ (anemone) đỏ rượu và dải ruy băng lụa uốn lượn có chiều sâu.
+
+## 3. Visual & Layout Specification (Bám sát mẫu thiết kế gốc)
+- **Khung hiển thị & Bảng màu:**
+  - Thiết kế mobile-first (khung nội dung chính rộng tối đa ~430px căn giữa trên màn hình lớn, nền ngoài hồng phấn nhạt `#F6ECEF`).
+  - Nền giấy kem trắng `#FFFDFB`; màu nhấn chủ đạo đỏ rượu vang đậm `#7D1128` (nút bấm, tiêu đề mục, viền ảnh, trái tim); hồng mận `#A84A62` (swatch dress code, viền mảnh, pagination dots); kem ấm `#F3E2C7` (swatch dress code, bao lì xì); chữ chính `#2D2426`, chữ phụ `#6E6265`.
+- **Typography (hỗ trợ đầy đủ dấu tiếng Việt):**
+  - *Script / Calligraphy* (kiểu Great Vibes / Alex Brush): tên cặp đôi trang bìa, tên đầy đủ cô dâu chú rể, tiêu đề tháng trên lịch.
+  - *Serif cổ điển* (kiểu Playfair Display / Cormorant Garamond): tiêu đề các mục in hoa (`THÔNG TIN LỄ CƯỚI`, `ALBUM ẢNH`, `DRESS CODE`...) và tên cặp đôi chữ hoa lớn ở Hero.
+  - *Sans-serif* (kiểu Plus Jakarta Sans): địa chỉ, giờ giấc, đếm ngược, form nhập liệu, lời chúc.
+- **Họa tiết & Thành phần xuyên suốt:**
+  - Hoa đỏ rượu vang (anemone/poppy) đặt ở các góc và rải xen kẽ hai bên mép trang khi cuộn.
+  - Dải ruy băng lụa đỏ rượu uốn lượn ngang trang kết hợp các đường cong mảnh SVG nối nhịp giữa các section.
+  - Nút nhạc nổi (Floating Music Toggle) hình tròn màu đỏ rượu vang có icon nốt nhạc ở góc dưới bên phải, xuất hiện xuyên suốt sau khi mở thiệp.
+- **8 Màn hình / Section theo thứ tự từ trên xuống:**
+  1. **Cover (Màn mở thiệp):** Card trắng bo góc nổi giữa nền hồng phấn mờ; phía trên có huy hiệu tròn đỏ chứa trái tim trắng; tên cặp đôi chữ thư pháp (`Minh Hoàng & Mỹ Ngọc`); đường kẻ ngang mảnh có trái tim nhỏ ở giữa; ngày `19 tháng 12, 2026`; dòng chữ `Thân Mời`; nút pill đỏ rượu `Mở thiệp`; 2 bông hoa đỏ rượu ở góc trên-trái và dưới-phải card. Bấm `Mở thiệp` mở mượt vào nội dung chính và bật nhạc nền.
+  2. **Hero (Cặp đôi):** Hai ảnh cưới studio đặt chồng lệch nhau, xoay nhẹ ngược chiều (`-4deg` và `3deg`), viền dày màu đỏ rượu vang; hoa lớn góc trên-phải; phía dưới là tên cặp đôi chữ hoa serif xếp lệch 2 dòng (`MINH HOÀNG` / `MỸ NGỌC`) trên nền dấu `&` mờ cỡ lớn; bên dưới có dải ruy băng lụa vắt ngang.
+  3. **Thông tin lễ cưới:** Tiêu đề `THÔNG TIN LỄ CƯỚI`; chia 2 cột ngang hàng ngăn cách bởi đường kẻ dọc mảnh ở giữa: cột trái nhà trai (`Ông Bà` + tên bố mẹ + địa chỉ), cột phải nhà gái (`Ông Bà` + tên bố mẹ + địa chỉ); dòng `TRÂN TRỌNG BÁO TIN / LỄ THÀNH HÔN CỦA CON CHÚNG TÔI`; tên đầy đủ chú rể chữ thư pháp + nhãn nhỏ `TRƯỞNG NAM` + dấu `&` + tên đầy đủ cô dâu chữ thư pháp + nhãn nhỏ `ÚT NỮ`; khối thông tin `LỄ THÀNH HÔN ĐƯỢC CỬ HÀNH TẠI TƯ GIA`, `VÀO LÚC 09:30 THỨ BẢY`, block ngày lớn `19 | THÁNG 12 / 2026` (số 19 to bên trái, đường kẻ dọc, tháng trên năm dưới bên phải) và dòng âm lịch `(TỨC NGÀY 11 THÁNG 11 NĂM BÍNH NGỌ)`.
+  4. **Album ảnh & Đếm ngược tiệc cưới:** Tiêu đề `ALBUM ẢNH` căn phải; carousel ảnh dạng thẻ bo góc xếp lớp (thẻ giữa nổi bật nhất, các thẻ hai bên thu nhỏ lùi ra sau) kèm dải chấm pagination dots bên dưới (chấm active kéo dài dạng pill đỏ rượu). Tiếp theo là mục `THÔNG TIN TIỆC CƯỚI`: `TIỆC CƯỚI SẼ DIỄN RA VÀO LÚC: 18:30 THỨ BẢY`, block ngày `19 | THÁNG 12 / 2026` + dòng âm lịch, và mục `CÙNG ĐẾM NGƯỢC` hiển thị thời gian thực dạng `X ngày Y giờ Z phút W giây`.
+  5. **Lịch tháng, RSVP & Bản đồ:** Khung card viền mảnh hiển thị lịch tháng `Tháng 12 / 2026` (cột `T2` đến `CN`), ngày cưới `19` nổi bật bằng icon trái tim đỏ rượu; bên dưới có link gạch chân `Thêm vào lịch` và nút chữ nhật bo góc đỏ rượu `XÁC NHẬN THAM DỰ` (bấm mở modal xác nhận đi/không đi + số người). Dải ruy băng lụa ngăn cách với mục `TIỆC CƯỚI SẼ TỔ CHỨC TẠI` kèm tên nhà hàng, địa chỉ và khung bản đồ có nút nổi `Mở trong Maps`.
+  6. **Dress code & Lịch trình ngày cưới:** Mục `DRESS CODE` (`Trang phục dự tiệc`) với 3 vòng tròn màu nằm ngang (đỏ rượu đậm, hồng mận, kem nhạt). Bên dưới là `LỊCH TRÌNH NGÀY CƯỚI` dạng timeline dọc: trục đứng mảnh màu đỏ nối 5 chấm tròn đỏ; bên trái mỗi chấm là giờ (`17:30`, `18:30`, `18:45`, `19:00`, `21:00`) kèm icon minh họa tinh tế (nhẫn cưới, ly champagne, chân nến); bên phải là tên hoạt động (`Đón khách`, `Khai tiệc`, `Rót rượu, cắt bánh`, `Phục vụ món chính`, `Kết thúc tiệc`).
+  7. **Sổ lưu bút:** Tiêu đề `SỔ LƯU BÚT` căn phải; form gồm ô input `Nhập tên*`, textarea `Nhập lời chúc*`, hàng nút bên dưới có nút vuông nhỏ icon đũa thần bên trái (bấm để điền gợi ý lời chúc mẫu) và nút đỏ rượu `GỬI LỜI CHÚC` bên phải. Phía dưới là danh sách các card lời chúc (mỗi card hiển thị tên người gửi màu đỏ rượu đậm bên trái, giờ & ngày gửi màu xám nhạt bên phải, nội dung lời chúc bên dưới).
+  8. **Hộp quà mừng & Footer:** Tiêu đề `HỘP QUÀ MỪNG`; hình minh họa 2 phong bao lì xì màu kem in hoa đỏ rượu xếp chồng chéo kèm dòng chữ `Nhấn để mở` (bấm mở modal hiển thị thông tin tài khoản ngân hàng / mã QR mừng cưới của chú rể & cô dâu + nút sao chép). Cuối cùng là lời cảm ơn (`Sự hiện diện của quý khách là niềm vinh hạnh của gia đình chúng tôi!`) và dải ruy băng lụa khép lại trang.
+
+## 4. State & File Tracking (`progress.md` & `architecture.md`)
+- Luôn đọc `progress.md` (và `architecture.md` sau khi được tạo) trước khi thực hiện lượt làm việc mới.
+- Sau khi hoàn thành mỗi Step, cập nhật ngay `progress.md`:
+  - Đánh dấu `[x]` ở Step đã xong và chuyển `Current Step` sang bước tiếp theo.
+  - Ghi các file đã tạo/sửa vào `Completed Files Log`.
+  - Ghi ngắn gọn lưu ý bàn giao vào `Handoff Notes`.
+
+
+## 6. UTF-8 khi tạo hoặc sửa file markdown/code:
+- Luôn ghi file bằng bảng mã UTF-8 chuẩn, viết tiếng Việt có dấu đầy đủ và chính xác, không xuất ký tự lỗi hoặc ký tự thay thế ().

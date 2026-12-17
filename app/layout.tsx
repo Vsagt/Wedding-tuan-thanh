@@ -1,36 +1,56 @@
 import type { Metadata } from "next";
-import { Inter, Great_Vibes } from "next/font/google";
+import { Geist, Geist_Mono, Playfair_Display, Great_Vibes } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
-import MusicPlayer from "../components/MusicPlayer"; // Thêm dòng này
+import MainLayout from "../components/MainLayout";
+import { MusicProvider } from "../context/MusicContext";
+import MusicToggle from "../components/ui/MusicToggle";
 
-const inter = Inter({ 
-  subsets: ["latin", "vietnamese"],
-  variable: "--font-inter",
+const geistSans = Geist({
+  variable: "--font-geist-sans",
+  subsets: ["latin"],
+});
+
+const geistMono = Geist_Mono({
+  variable: "--font-geist-mono",
+  subsets: ["latin"],
+});
+
+const playfairDisplay = Playfair_Display({
+  subsets: ["latin"],
+  weight: ["400", "700", "900"],
+  variable: "--font-playfair",
 });
 
 const greatVibes = Great_Vibes({
   subsets: ["latin"],
-  weight: "400",
+  weight: ["400"],
   variable: "--font-great-vibes",
 });
 
+const carattereFont = localFont({
+  src: "../public/fonts/Carattere-Regular.ttf",
+  variable: "--font-carattere",
+  display: "swap",
+});
+
 export const metadata: Metadata = {
-  title: "Đám Cưới Tuấn & Thanh",
-  description: "Mời bạn đến dự lễ cưới của chúng mình",
+  title: "Wedding Invitation",
+  description: "A beautiful wedding invitation",
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="vi" className={`${inter.variable} ${greatVibes.variable}`}>
-      <body className={`${inter.variable} antialiased`}>
-        {children}
-        {/* Thêm MusicPlayer vào đây */}
-        <MusicPlayer />
-      </body>
-    </html>
+    <MusicProvider>
+      <html
+        lang="en"
+        className={`${geistSans.variable} ${geistMono.variable} ${playfairDisplay.variable} ${greatVibes.variable} ${carattereFont.variable} h-full antialiased`}
+      >
+        <body className="min-h-full flex flex-col">
+          <MainLayout>{children}</MainLayout>
+          <MusicToggle />
+        </body>
+      </html>
+    </MusicProvider>
   );
 }

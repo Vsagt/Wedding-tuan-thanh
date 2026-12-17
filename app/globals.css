@@ -1,35 +1,32 @@
 @import "tailwindcss";
 
 :root {
-  --background: #F5F1E6;
-  --foreground: #4A3728;
+  --background: #ffffff;
+  --foreground: #171717;
+  --ux-burgundy: #7D1128;
+  --ux-plum: #A84A62;
+  --ux-cream: #F3E2C7;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-playfair: var(--font-playfair);
-  --font-montserrat: var(--font-montserrat);
+  --color-ux-burgundy: var(--ux-burgundy);
+  --color-ux-plum: var(--ux-plum);
+  --color-ux-cream: var(--ux-cream);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --foreground: #0a0a0a;
+    --background: #ededed;
   }
 }
 
-/* FORCE FONTS FOR VIETNAMESE */
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-montserrat), sans-serif !important;
-}
-
-h1, h2, h3, h4, h5, h6, .font-serif {
-  font-family: var(--font-playfair), serif !important;
-}
-
-p, span, div, li {
-  font-family: var(--font-montserrat), sans-serif !important;
+  font-family: Arial, Helvetica, sans-serif;
 }
