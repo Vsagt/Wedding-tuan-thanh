@@ -16,7 +16,7 @@ const WeddingInfoCountdown = () => {
   useEffect(() => {
     const timer = setInterval(() => {
       const now = new Date();
-      const difference = targetDate - now;
+      const difference = targetDate.getTime() - now.getTime();
 
       if (difference > 0) {
         setTimeLeft({
