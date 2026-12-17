@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect, useCallback } from 'react';
 import Image from 'next/image';
-import { motion } from 'framer-motion';
+import { motion, PanInfo } from 'framer-motion';
 
 /**
  * PhotoGallery Component - Fixed Smooth Transition
@@ -45,18 +45,16 @@ const PhotoGallery = () => {
     updateInteraction();
   }, [totalImages, updateInteraction]);
 
-  const onDragStart = (e: React.MouseEvent | React.TouchEvent) => {
-    const clientX = 'touches' in e ? e.touches[0].clientX : e.clientX;
-    setDragStart(clientX);
+  const onDragStart = (_event: MouseEvent | TouchEvent | PointerEvent, info: PanInfo) => {
+    setDragStart(info.point.x);
   };
 
-  const onDrag = (e: React.MouseEvent | React.TouchEvent) => {
-    const clientX = 'touches' in e ? e.touches[0].clientX : e.clientX;
-    setDragCurrent(clientX);
+  const onDrag = (_event: MouseEvent | TouchEvent | PointerEvent, info: PanInfo) => {
+    setDragCurrent(info.point.x);
   };
 
-  const onDragEnd = () => {
-    const diff = dragStart - dragCurrent;
+  const onDragEnd = (_event: MouseEvent | TouchEvent | PointerEvent, info: PanInfo) => {
+    const diff = dragStart - info.point.x;
     if (Math.abs(diff) > 50) {
       if (diff > 0) {
         handleNext();
