@@ -8,18 +8,21 @@ import SectionRibbon from './decorations/SectionRibbon';
 import PhotoGallery from './sections/PhotoGallery';
 import WeddingInfoCountdown from './sections/WeddingInfoCountdown';
 import Guestbook from './sections/Guestbook';
+import GiftBox from './sections/GiftBox';
 
 // Các component giả lập cho các phần chưa làm
 const Countdown = () => <div className="p-20 text-center bg-gray-50">Đếm Ngược (Sẽ cập nhật)</div>;
 const RSVP = () => <div className="p-20 text-center bg-gray-50">Xác Nhận Tham Dự (Sẽ cập nhật)</div>;
-const Schedule = () => <div className="p-20 text-center bg-gray-50">Lịch Trình (Sẽ cập nhật)</div>;
+const MAP = () => <div className="p-20 text-center bg-gray-50">Bản Đồ (Sẽ cập nhật)</div>;
 
 const MainPage = () => {
   return (
     <div className="flex flex-col w-full">
       {/* Section: Hero */}
       <div className="relative">
-        <Flower left="80%" top="10%" scale={2.7} rotate={-30} zIndex={0} />
+        <Flower left="80%" top="11%" scale={2.7} rotate={-30} zIndex={0} />
+        <Flower left="80%" top="11%" scale={2.7} rotate={-30} zIndex={0} />
+        <Flower left="38%" top="97%" scale={1.8} rotate={-55} zIndex={0} />
         <Flower left="38%" top="97%" scale={1.8} rotate={-55} zIndex={0} />
         
         <div className="relative z-10">
@@ -31,6 +34,7 @@ const MainPage = () => {
       {/* Section: Family */}
       <div className="relative">
       
+        <Flower left="68%" top="48%" scale={1} rotate={-32} zIndex={0} />
         <Flower left="68%" top="48%" scale={1} rotate={-32} zIndex={0} />
         
         <div className="relative z-10">
@@ -56,28 +60,30 @@ const MainPage = () => {
       </div>
       <SectionRibbon />
 
-      {/* Section: Schedule */}
+      {/* Section: MAP */}
       <div className="relative">
         <Flower left="80%" top="40%" scale={1} rotate={-5} zIndex={0} />
         <Flower left="80%" top="40%" scale={1} rotate={-5} zIndex={0} />
         
         <div className="relative z-10">
-          <Schedule />
+          <MAP />
         </div>
       </div>
       <SectionRibbon />
 
       {/* Section: Guestbook */}
       <div className="relative">
-        <Flower left="80%" top="40%" scale={1} rotate={-5} zIndex={0} />
-        <Flower left="80%" top="40%" scale={1} rotate={-5} zIndex={0} />
+        <Flower left="68%" top="13%" scale={2} rotate={-25} zIndex={0} />
+        <Flower left="68%" top="13%" scale={2} rotate={-25} zIndex={0} />
+        <Flower left="1%" top="107%" scale={2.3} rotate={25} zIndex={0} />
+        <Flower left="1%" top="107%" scale={2.3} rotate={25} zIndex={0} />
         
         <div className="relative z-10">
           <Guestbook />
         </div>
       </div>
-      <SectionRibbon />
-      
+    
+      <GiftBox />
       <footer className="p-10 text-center text-gray-400 text-xs">
         <p>Wedding Invitation. Vibe code 100%=gemma4.</p>
       </footer>

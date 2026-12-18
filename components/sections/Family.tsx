@@ -48,7 +48,7 @@ const Family = () => {
             LỄ THÀNH HÔN ĐƯỢC CỬ HÀNH TẠI
           </h3>
           <h3 className="text-lg md:text-2xl font-serif text-ux-burgundy">
-            TƯ GIA
+            TƯ GIA NHÀ TRAI
           </h3>
           <p className="text-[11px] md:text-sm font-sans text-ux-foreground tracking-[0.2em] uppercase mt-2">
             VÀO LÚC 09:30, THỨ SÁU

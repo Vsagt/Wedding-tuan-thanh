@@ -42,7 +42,7 @@ const Guestbook = () => {
 
   return (
     <section className="py-16 px-4 max-w-[430px] mx-auto">
-      <div className="text-center mb-12">
+      <div className="text-center mb-24">
         <h2 className="text-2xl font-serif text-ux-burgundy mb-2" style={{ fontFamily: 'var(--font-playfair)' }}>
           NHỮNG LỜI CHÚC DÀNH CHO ĐÔI TRẺ
         </h2>
