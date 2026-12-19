@@ -12,8 +12,12 @@ const Family = () => {
         <div className="flex flex-row items-center justify-center gap-4 md:gap-12">
           <div className="space-y-2 flex-1">
             <p className="text-foreground uppercase font-bold tracking-widest text-[13px] md:text-xs">Nhà Trai</p>
-            <p className="text-base md:text-lg mb-0 font-semibold  text-ux-burgundy">Vì Văn Hùng</p> 
-            <p className="text-base md:text-lg mb-2 font-semibold text-ux-burgundy">Nguyễn Thị Sinh</p>
+            <p className="text-center md:text-lg mr-6 mb-0 font-semibold text-ux-burgundy">
+  <span className="relative inline-block -translate-x-[5px] text-xs md:text-sm font-normal text-gray-500 mr-1">Ông:</span>
+  Vì Văn Hùng</p> 
+            <p className="text-center md:text-lg ml-3 mb-2 font-semibold text-ux-burgundy">
+  <span className="relative inline-block -translate-x-[5px] text-xs md:text-sm font-normal text-gray-500 mr-1">Bà:</span>
+  Nguyễn Thị Sinh</p>
             <p className="text-xs md:text-sm text-foreground">Thôn Minh Thịnh, xã Kiên Thọ, tỉnh Thanh Hóa</p>
           </div>
 
@@ -22,8 +26,14 @@ const Family = () => {
 
           <div className="space-y-2 flex-1">
             <p className="text-foreground uppercase font-bold tracking-widest text-[13px] md:text-xs">Nhà Gái</p>
-            <p className="text-base md:text-lg mb-0 font-semibold text-ux-burgundy">Lê Văn Trọng</p>
-            <p className="text-base md:text-lg mb-2 font-semibold text-ux-burgundy">Phan Thị Lịch</p>
+            <p className="text-center md:text-lg mr-6 mb-0 font-semibold text-ux-burgundy">
+  <span className="relative inline-block -translate-x-[5px] text-xs md:text-sm font-normal text-gray-500 mr-1">Ông:</span>
+  Lê Văn Trọng
+</p>
+            <p className="text-center md:text-lg mr-3 mb-2 font-semibold text-ux-burgundy">
+  <span className="relative inline-block -translate-x-[5px] text-xs md:text-sm font-normal text-gray-500 mr-1">Bà:</span>
+  Phan Thị Lịch
+</p>
             <p className="text-xs md:text-sm text-foreground">Thôn Phố Cát, xã Vân Du, tỉnh Thanh Hóa</p>
           </div>
         </div>
