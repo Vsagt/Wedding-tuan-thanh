@@ -41,6 +41,15 @@ const GiftBox = () => {
   return (
     <section className="relative py-20 px-4 max-w-[430px] mx-auto overflow-hidden text-center">
       <div className="flex flex-col items-center justify-center">
+         <h2 
+          className="text-ux-burgundy text-[22px] md:text-3xl font-bold mb-8 text-center leading-tight"
+          style={{ 
+            fontFamily: 'var(--font-playfair)',
+            transform: 'translate(55px, 120px)', // Chỉnh số ở đây cho đến khi ưng ý
+          }}
+          >
+          HỘP QUÀ MỪNG
+        </h2>
         <div className="relative w-[300px] h-[300px] md:w-[350px] md:h-[350px] flex items-center justify-center">
           <AnimatePresence mode="wait">
             {!isOpen ? (
@@ -182,10 +191,10 @@ const GiftBox = () => {
             ease: "easeInOut",
           }}
           className="mt-4 text-ux-burgundy font-serif text-lg"
-           style={{ 
-          transform: 'translate(70px, 45px)', // Chỉnh số ở đây cho đến khi ưng ý
-          margin: '0' // Đảm bảo không bị margin mặc định làm lệch 
-}}
+          style={{
+            transform: 'translate(70px, 45px)', // Chỉnh số ở đây cho đến khi ưng ý
+            margin: '0', // Đảm bảo không bị margin mặc định làm lệch
+          }}
         >
           {isOpen ? "" : "Nhấn để mở"}
         </motion.p>

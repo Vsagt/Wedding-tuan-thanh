@@ -9,6 +9,7 @@ import PhotoGallery from './sections/PhotoGallery';
 import WeddingInfoCountdown from './sections/WeddingInfoCountdown';
 import Guestbook from './sections/Guestbook';
 import GiftBox from './sections/GiftBox';
+import WeddingMap from './sections/WeddingMap';
 
 // Các component giả lập cho các phần chưa làm
 const Countdown = () => <div className="p-20 text-center bg-gray-50">Đếm Ngược (Sẽ cập nhật)</div>;
@@ -60,13 +61,13 @@ const MainPage = () => {
       </div>
       <SectionRibbon />
 
-      {/* Section: MAP */}
+      {/* Section: Wedding Map */}
       <div className="relative">
-        <Flower left="80%" top="40%" scale={1} rotate={-5} zIndex={0} />
-        <Flower left="80%" top="40%" scale={1} rotate={-5} zIndex={0} />
+        <Flower left="-15%" top="92%" scale={2} rotate={40} zIndex={0} />
+        <Flower left="-15%" top="92%" scale={2} rotate={40} zIndex={0} />
         
         <div className="relative z-10">
-          <MAP />
+          <WeddingMap />
         </div>
       </div>
       <SectionRibbon />
@@ -75,8 +76,8 @@ const MainPage = () => {
       <div className="relative">
         <Flower left="68%" top="13%" scale={2} rotate={-25} zIndex={0} />
         <Flower left="68%" top="13%" scale={2} rotate={-25} zIndex={0} />
-        <Flower left="1%" top="107%" scale={2.3} rotate={25} zIndex={0} />
-        <Flower left="1%" top="107%" scale={2.3} rotate={25} zIndex={0} />
+        <Flower left="1%" top="105%" scale={2.3} rotate={25} zIndex={0} />
+        <Flower left="1%" top="105%" scale={2.3} rotate={25} zIndex={0} />
         
         <div className="relative z-10">
           <Guestbook />

@@ -41,7 +41,10 @@ const CoverPage = ({ onOpenInvitation }: CoverPageProps) => {
         </h2>
         
         <div className="flex justify-center mb-2">
-          <div className="w-8 h-8 md:w-10 md:h-10 bg-ux-burgundy rounded-full flex items-center justify-center shadow-sm">
+          <div 
+            className="w-8 h-8 md:w-10 md:h-10 bg-ux-burgundy rounded-full flex items-center justify-center shadow-sm"
+            style={{ animation: 'heartbeat 1.5s ease-in-out infinite' }}
+          >
             <svg 
               viewBox="0 0 24 24" 
               className="w-5 h-5 md:w-7 md:h-7 fill-white" 
@@ -75,6 +78,14 @@ const CoverPage = ({ onOpenInvitation }: CoverPageProps) => {
                 transform: scale(1.03);
                 box-shadow: 0 0 20px 5px rgba(125, 17, 40, 0.3);
               }
+            }
+            @keyframes heartbeat {
+              0% { transform: scale(1); }
+              14% { transform: scale(1.3); }
+              28% { transform: scale(1); }
+              42% { transform: scale(1.3); }
+              70% { transform: scale(1); }
+              100% { transform: scale(1); }
             }
           `}</style>
         </button>
